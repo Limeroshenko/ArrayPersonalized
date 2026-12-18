@@ -1,5 +1,5 @@
 %gen_inp
-#2026.12.13
+#2026.12.18
 # 行列輸入法 30 鍵版鍵碼表 array30 for gcin (v2026-1.0),2026-03-29
 # 官方下載網址 https://github.com/gontera/array30
 # 有關本鍵碼表使用說明，請參閱 https://github.com/gontera/array30/wiki
@@ -101214,7 +101214,7 @@ xs;;	網咖
 args	再也
 kfng	什麼也
 kfnr	什麼都
-csll	沈甸甸
+csll	沉甸甸
 y.zg	變成了
 vkvk	檢核
 fhko	薄伽丘
